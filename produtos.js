@@ -1,7 +1,7 @@
 window.PRODUTOS=[
 {
 "id": "BA363",
-"nome": "Anel",
+"nome": "Anel Meia Aliança Dourado Cravejado",
 "cat": "Anel",
 "tipo": "Banhada",
 "promo": false,
@@ -23,7 +23,7 @@ window.PRODUTOS=[
 },
 {
 "id": "AY896",
-"nome": "Anel",
+"nome": "Anel Constelação Dourado Colorido",
 "cat": "Anel",
 "tipo": "Banhada",
 "promo": false,
@@ -39,7 +39,7 @@ window.PRODUTOS=[
 },
 {
 "id": "AU327",
-"nome": "Anel",
+"nome": "Anel Abaulado Dourado com Pedras Coloridas",
 "cat": "Anel",
 "tipo": "Banhada",
 "promo": false,
@@ -55,7 +55,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BK699D",
-"nome": "Anel 2 Banhos Ultra Ion",
+"nome": "Anel Elo Bicolor Dourado e Prateado",
 "cat": "Anel",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -71,7 +71,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BG890G",
-"nome": "Anel 4mm Ultra Ion",
+"nome": "Aliança Lisa Prateada 4 mm",
 "cat": "Anel",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -87,7 +87,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BK156D",
-"nome": "Anel 6mm Ultra Ion",
+"nome": "Aliança Lisa Dourada 6 mm",
 "cat": "Anel",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -127,7 +127,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BM144D",
-"nome": "Anel Agata Preto Pedra Natural Ultra Ion",
+"nome": "Anel Oval Dourado com Ágata Preta",
 "cat": "Anel",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -143,7 +143,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BL066D",
-"nome": "Anel Ajustável Jade Pedra Natural Ultra Ion",
+"nome": "Anel Oval Jade Verde Ajustável",
 "cat": "Anel",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -159,7 +159,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BL073D",
-"nome": "Anel Ajustável Lazúli Pedra Natural Ultra Ion",
+"nome": "Anel Oval Lápis-Lazúli Ajustável",
 "cat": "Anel",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -175,7 +175,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BM159D",
-"nome": "Anel Ajustável Lazúli Pedra Natural Ultra Ion",
+"nome": "Anel Gota Lápis-Lazúli Ajustável",
 "cat": "Anel",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -191,7 +191,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BL061D",
-"nome": "Anel Ajustável Olho de Tigre Pedra Natural Ultra Ion",
+"nome": "Anel Largo Dourado Olho de Tigre Ajustável",
 "cat": "Anel",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -207,7 +207,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BL840D",
-"nome": "Anel Ajustável Pérola Ultra Ion",
+"nome": "Anel Gota Dourado com Pérola Ajustável",
 "cat": "Anel",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -223,7 +223,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BM087D",
-"nome": "Anel Ajustável Ultra Ion",
+"nome": "Anel Oval Branco e Dourado Ajustável",
 "cat": "Anel",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -239,7 +239,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BJ730D",
-"nome": "Anel Ajustável Ultra Ion",
+"nome": "Anel Leque Dourado Ajustável",
 "cat": "Anel",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -255,7 +255,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BK363D",
-"nome": "Anel Ajustável Ultra Ion",
+"nome": "Anel Círculo Vazado Dourado Ajustável",
 "cat": "Anel",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -271,7 +271,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BL009D",
-"nome": "Anel Ajustável Ultra Ion",
+"nome": "Anel Três Conchas Dourado Ajustável",
 "cat": "Anel",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -287,7 +287,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BA517",
-"nome": "Anel Citrino Safira Tanzanita Esmeralda Ametista",
+"nome": "Anel Dourado Colorido com Folhinhas",
 "cat": "Anel",
 "tipo": "Banhada",
 "promo": true,
@@ -303,7 +303,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BB208",
-"nome": "Anel Cristal",
+"nome": "Anel Dourado com Cristal Retangular",
 "cat": "Anel",
 "tipo": "Banhada",
 "promo": false,
@@ -325,7 +325,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BM272",
-"nome": "Anel Cristal Ródio Branco",
+"nome": "Anel Gota Prateado com Cristais",
 "cat": "Anel",
 "tipo": "Banhada",
 "promo": false,
@@ -341,7 +341,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BF043",
-"nome": "Anel Infantil",
+"nome": "Anel Infantil ABC Dourado Cravejado",
 "cat": "Anel",
 "tipo": "Banhada",
 "promo": false,
@@ -357,7 +357,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BK137D",
-"nome": "Anel Maleavel Ultra Ion",
+"nome": "Anel Maleável Canelado Dourado",
 "cat": "Anel",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -373,7 +373,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BL810D",
-"nome": "Anel Olho de Tigre Pedra Natural Ultra Ion",
+"nome": "Anel Vintage Dourado Olho de Tigre",
 "cat": "Anel",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -389,7 +389,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BB205",
-"nome": "Anel Ródio Branco",
+"nome": "Anel Abaulado Prateado Cravejado",
 "cat": "Anel",
 "tipo": "Banhada",
 "promo": false,
@@ -405,7 +405,7 @@ window.PRODUTOS=[
 },
 {
 "id": "AW261",
-"nome": "Anel Ródio Branco",
+"nome": "Anel Liso Prateado com Ponto de Luz",
 "cat": "Anel",
 "tipo": "Banhada",
 "promo": false,
@@ -433,7 +433,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BK136D",
-"nome": "Anel Ultra Ion",
+"nome": "Aliança Lisa Dourada",
 "cat": "Anel",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -467,7 +467,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BK226D",
-"nome": "Anel Ultra Ion",
+"nome": "Anel Fininho Dourado Arco-Íris",
 "cat": "Anel",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -483,7 +483,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BK262D",
-"nome": "Anel Ultra Ion",
+"nome": "Anel Dourado com Três Pontos de Luz",
 "cat": "Anel",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -499,7 +499,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BK085D",
-"nome": "Anel Ultra Ion",
+"nome": "Anel Fininho Dourado com Ponto de Luz",
 "cat": "Anel",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -521,7 +521,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BK078D",
-"nome": "Anel Ultra Ion",
+"nome": "Anel Coração Vazado Dourado",
 "cat": "Anel",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -537,7 +537,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BK133D",
-"nome": "Anel Ultra Ion",
+"nome": "Anel Solitário Retangular Dourado",
 "cat": "Anel",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -553,7 +553,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BJ932D",
-"nome": "Anel Ultra Ion",
+"nome": "Anel Dourado com Pedra Verde Orgânica",
 "cat": "Anel",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -569,7 +569,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BK217D",
-"nome": "Anel Ultra Ion Pérola",
+"nome": "Anel Fininho Dourado com Pérola",
 "cat": "Anel",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -585,7 +585,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BK487",
-"nome": "Brinco",
+"nome": "Argolinha Dourada com Concha",
 "cat": "Brinco",
 "tipo": "Banhada",
 "promo": false,
@@ -601,7 +601,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BM351",
-"nome": "Brinco 11mm Cristal Ródio Branco",
+"nome": "Brinco Raminho de Cristais",
 "cat": "Brinco",
 "tipo": "Banhada",
 "promo": false,
@@ -617,7 +617,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BM397",
-"nome": "Brinco 11mm Esmeralda Ródio Branco",
+"nome": "Brinco Raminho Verde-Esmeralda",
 "cat": "Brinco",
 "tipo": "Banhada",
 "promo": false,
@@ -633,7 +633,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BM399",
-"nome": "Brinco 11mm Preto Ródio Branco",
+"nome": "Brinco Raminho Preto",
 "cat": "Brinco",
 "tipo": "Banhada",
 "promo": false,
@@ -649,7 +649,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BM398",
-"nome": "Brinco 11mm Rubi Pink Ródio Branco",
+"nome": "Brinco Raminho Rosa-Rubi",
 "cat": "Brinco",
 "tipo": "Banhada",
 "promo": false,
@@ -665,7 +665,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BM369",
-"nome": "Brinco 11mm Safira Ródio Branco",
+"nome": "Brinco Raminho Azul-Safira",
 "cat": "Brinco",
 "tipo": "Banhada",
 "promo": false,
@@ -681,7 +681,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BM219",
-"nome": "Brinco 12mm Preto Ródio Branco",
+"nome": "Brinco Flor Oval Preto",
 "cat": "Brinco",
 "tipo": "Banhada",
 "promo": false,
@@ -697,7 +697,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BM217",
-"nome": "Brinco 12mm Rosa Ródio Branco",
+"nome": "Brinco Flor Oval Rosa",
 "cat": "Brinco",
 "tipo": "Banhada",
 "promo": false,
@@ -713,7 +713,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BJ286D",
-"nome": "Brinco 13mm Ultra Ion",
+"nome": "Brinco Trevo Rosa e Dourado",
 "cat": "Brinco",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -729,7 +729,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BM430",
-"nome": "Brinco 13x16mm Argola Cristal",
+"nome": "Argola Triangular Dourada Cravejada",
 "cat": "Brinco",
 "tipo": "Banhada",
 "promo": false,
@@ -745,7 +745,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BL145D",
-"nome": "Brinco 14mm Argola Ultra Ion",
+"nome": "Argola Lisa Dourada 14 mm",
 "cat": "Brinco",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -761,7 +761,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BL146G",
-"nome": "Brinco 14mm Argola Ultra Ion",
+"nome": "Argola Lisa Prateada 14 mm",
 "cat": "Brinco",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -777,7 +777,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BM384",
-"nome": "Brinco 1x10mm Argola Rubi Pink",
+"nome": "Meia Argola Cravejada Rosa-Rubi",
 "cat": "Brinco",
 "tipo": "Banhada",
 "promo": false,
@@ -793,7 +793,7 @@ window.PRODUTOS=[
 },
 {
 "id": "AS330",
-"nome": "Brinco 4x6mm Ródio Branco Rubi",
+"nome": "Brinco Oval Vermelho-Rubi",
 "cat": "Brinco",
 "tipo": "Banhada",
 "promo": true,
@@ -809,7 +809,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BC864",
-"nome": "Brinco 5x7mm Ródio Branco Esmeralda",
+"nome": "Brinco Gota Verde-Esmeralda Prateado",
 "cat": "Brinco",
 "tipo": "Banhada",
 "promo": false,
@@ -825,7 +825,7 @@ window.PRODUTOS=[
 },
 {
 "id": "AV356",
-"nome": "Brinco 6mm Ródio Branco",
+"nome": "Brinco Bolinha Perolada 6 mm",
 "cat": "Brinco",
 "tipo": "Banhada",
 "promo": false,
@@ -841,7 +841,7 @@ window.PRODUTOS=[
 },
 {
 "id": "AQ087",
-"nome": "Brinco 6mm Ródio Branco Rubi",
+"nome": "Brinco Redondo Vermelho-Rubi 6 mm",
 "cat": "Brinco",
 "tipo": "Banhada",
 "promo": true,
@@ -857,7 +857,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BM433",
-"nome": "Brinco 7x14mm Argola Colorido Ródio Branco",
+"nome": "Argola Prateada com Pedras Coloridas",
 "cat": "Brinco",
 "tipo": "Banhada",
 "promo": false,
@@ -873,7 +873,7 @@ window.PRODUTOS=[
 },
 {
 "id": "AO662",
-"nome": "Brinco 8mm Ródio Branco",
+"nome": "Brinco Bolinha Perolada 8 mm",
 "cat": "Brinco",
 "tipo": "Banhada",
 "promo": false,
@@ -889,7 +889,7 @@ window.PRODUTOS=[
 },
 {
 "id": "AQ933",
-"nome": "Brinco 8mm Ródio Branco Rubi",
+"nome": "Brinco Redondo Vermelho-Rubi 8 mm",
 "cat": "Brinco",
 "tipo": "Banhada",
 "promo": true,
@@ -905,7 +905,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BM432",
-"nome": "Brinco 8x21mm Argola Esmeralda Ródio Branco",
+"nome": "Argola Cristais e Verde-Esmeralda",
 "cat": "Brinco",
 "tipo": "Banhada",
 "promo": false,
@@ -921,7 +921,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BM401",
-"nome": "Brinco 9mm Esmeralda Ródio Branco",
+"nome": "Brinco Coração Verde-Esmeralda",
 "cat": "Brinco",
 "tipo": "Banhada",
 "promo": false,
@@ -937,7 +937,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BM422",
-"nome": "Brinco 9mm Safira Ródio Branco",
+"nome": "Brinco Quadrado Azul-Safira",
 "cat": "Brinco",
 "tipo": "Banhada",
 "promo": false,
@@ -953,7 +953,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BM088D",
-"nome": "Brinco Agata Branca Pedra Natural Ultra Ion",
+"nome": "Brinco Retangular Dourado Ágata Branca",
 "cat": "Brinco",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -969,7 +969,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BM333",
-"nome": "Brinco Argola 2x13mm Colorido",
+"nome": "Argolinha Dourada com Estrela Colorida",
 "cat": "Brinco",
 "tipo": "Banhada",
 "promo": false,
@@ -985,7 +985,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BG073G",
-"nome": "Brinco Argola 4x19mm Ultra Ion",
+"nome": "Argola Lisa Prateada 19 mm",
 "cat": "Brinco",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -1001,7 +1001,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BL225D",
-"nome": "Brinco Argola Azul Ultra Ion",
+"nome": "Argolinha Dourada com Flor Azul",
 "cat": "Brinco",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -1017,7 +1017,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BL273",
-"nome": "Brinco Argola Banhado Lazúli Pedra Natural",
+"nome": "Argolinha Dourada Lápis-Lazúli e Pérola",
 "cat": "Brinco",
 "tipo": "Banhada",
 "promo": false,
@@ -1033,7 +1033,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BL517",
-"nome": "Brinco Argola Cristal",
+"nome": "Brinco Flor Dourada com Cristais",
 "cat": "Brinco",
 "tipo": "Banhada",
 "promo": false,
@@ -1049,7 +1049,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BL283",
-"nome": "Brinco Argola Cristal",
+"nome": "Brinco Garra Dourado Cravejado",
 "cat": "Brinco",
 "tipo": "Banhada",
 "promo": false,
@@ -1065,7 +1065,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BK657",
-"nome": "Brinco Argola Esmeralda",
+"nome": "Argola Dupla Dourada Verde-Esmeralda",
 "cat": "Brinco",
 "tipo": "Banhada",
 "promo": false,
@@ -1081,7 +1081,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BL475",
-"nome": "Brinco Argola Pérola Cristal",
+"nome": "Argolinha Prateada Cravejada com Pérola",
 "cat": "Brinco",
 "tipo": "Banhada",
 "promo": false,
@@ -1097,7 +1097,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BJ315D",
-"nome": "Brinco Argola Ultra Ion",
+"nome": "Argola Martelada Dourada",
 "cat": "Brinco",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -1113,7 +1113,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BJ321D",
-"nome": "Brinco Argola Ultra Ion",
+"nome": "Argola Coração Martelado Dourada",
 "cat": "Brinco",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -1129,7 +1129,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BL349",
-"nome": "Brinco Citrino",
+"nome": "Brinco Coração Amarelo-Citrino",
 "cat": "Brinco",
 "tipo": "Banhada",
 "promo": false,
@@ -1145,7 +1145,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BK035",
-"nome": "Brinco Cristal",
+"nome": "Brinco Três Fios Dourado com Cristais",
 "cat": "Brinco",
 "tipo": "Banhada",
 "promo": false,
@@ -1161,7 +1161,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BK922",
-"nome": "Brinco Cristal Ródio Branco",
+"nome": "Brinco Cascata de Cristais Prateado",
 "cat": "Brinco",
 "tipo": "Banhada",
 "promo": false,
@@ -1177,7 +1177,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BL277",
-"nome": "Brinco Esmeralda",
+"nome": "Brinco Gota Cravejado Verde-Esmeralda",
 "cat": "Brinco",
 "tipo": "Banhada",
 "promo": false,
@@ -1193,7 +1193,7 @@ window.PRODUTOS=[
 },
 {
 "id": "AJ997",
-"nome": "Brinco Fusion 10x14mm",
+"nome": "Brinco Gota Azul Fusion",
 "cat": "Brinco",
 "tipo": "Banhada",
 "promo": false,
@@ -1209,7 +1209,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BB382",
-"nome": "Brinco Fusion Original 10x14mm Esmeralda",
+"nome": "Brinco Gota Verde-Esmeralda Fusion",
 "cat": "Brinco",
 "tipo": "Banhada",
 "promo": false,
@@ -1225,7 +1225,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BD429",
-"nome": "Brinco Infantil",
+"nome": "Brinco Infantil Chave do Coração",
 "cat": "Brinco",
 "tipo": "Banhada",
 "promo": false,
@@ -1241,7 +1241,7 @@ window.PRODUTOS=[
 },
 {
 "id": "AS702",
-"nome": "Brinco Piercing 18mm Ródio Branco",
+"nome": "Piercing Argola Prateado 18 mm",
 "cat": "Brinco",
 "tipo": "Banhada",
 "promo": false,
@@ -1257,7 +1257,7 @@ window.PRODUTOS=[
 },
 {
 "id": "AS809",
-"nome": "Brinco Piercing 21mm Ródio Branco",
+"nome": "Piercing Argola Largo Prateado 21 mm",
 "cat": "Brinco",
 "tipo": "Banhada",
 "promo": true,
@@ -1273,7 +1273,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BL285",
-"nome": "Brinco Piercing Turquesa",
+"nome": "Piercing Dourado Cravejado Azul-Turquesa",
 "cat": "Brinco",
 "tipo": "Banhada",
 "promo": false,
@@ -1289,7 +1289,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BK543D",
-"nome": "Brinco Pérola Ultra Ion",
+"nome": "Brinco Pérola com Garras Douradas",
 "cat": "Brinco",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -1305,7 +1305,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BM259",
-"nome": "Brinco Pérola Água Marinha",
+"nome": "Brinco Oval Azul-Água com Pérola",
 "cat": "Brinco",
 "tipo": "Banhada",
 "promo": false,
@@ -1321,7 +1321,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BD215",
-"nome": "Brinco Quadrado 5mm Ródio Branco Rubi",
+"nome": "Brinco Quadrado Vermelho-Rubi 5 mm",
 "cat": "Brinco",
 "tipo": "Banhada",
 "promo": true,
@@ -1337,7 +1337,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BD165",
-"nome": "Brinco Redondo 4mm Ródio Branco Esmeralda",
+"nome": "Brinco Redondo Verde-Esmeralda 4 mm",
 "cat": "Brinco",
 "tipo": "Banhada",
 "promo": true,
@@ -1353,7 +1353,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BD167",
-"nome": "Brinco Redondo 5mm Ródio Branco Esmeralda Lady 40",
+"nome": "Brinco Redondo Verde-Esmeralda 5 mm",
 "cat": "Brinco",
 "tipo": "Banhada",
 "promo": true,
@@ -1369,7 +1369,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BD169",
-"nome": "Brinco Redondo 6mm Ródio Branco Esmeralda",
+"nome": "Brinco Redondo Verde-Esmeralda 6 mm",
 "cat": "Brinco",
 "tipo": "Banhada",
 "promo": false,
@@ -1385,7 +1385,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BM164D",
-"nome": "Brinco Resina Ambar Ultra Ion",
+"nome": "Brinco Orgânico em Resina Rosa",
 "cat": "Brinco",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -1401,7 +1401,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BK929",
-"nome": "Brinco Rubi Ródio Branco",
+"nome": "Brinco Floral Prateado Vermelho-Rubi",
 "cat": "Brinco",
 "tipo": "Banhada",
 "promo": false,
@@ -1417,7 +1417,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BM237",
-"nome": "Brinco Ródio Branco",
+"nome": "Brinco Mandala Prateado Cravejado",
 "cat": "Brinco",
 "tipo": "Banhada",
 "promo": false,
@@ -1433,7 +1433,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BK118D",
-"nome": "Brinco Trio Ultra Ion",
+"nome": "Trio de Brincos Argola, Cristal e Bolinha",
 "cat": "Brinco",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -1449,7 +1449,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BK080D",
-"nome": "Brinco Trio Ultra Ion Cristal",
+"nome": "Trio de Brincos Ponto de Luz Dourado",
 "cat": "Brinco",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -1465,7 +1465,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BL483",
-"nome": "Brinco Turmalina Fusion Ródio Branco",
+"nome": "Brinco Quadrado Verde-Água Fusion",
 "cat": "Brinco",
 "tipo": "Banhada",
 "promo": false,
@@ -1481,7 +1481,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BK689D",
-"nome": "Brinco Turquesa Pedra Natural Ultra Ion",
+"nome": "Brinco Folha Dourado com Turquesa",
 "cat": "Brinco",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -1497,7 +1497,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BK956D",
-"nome": "Brinco Turquesa Pedra Natural Ultra Ion",
+"nome": "Brinco Redondo Dourado com Turquesa",
 "cat": "Brinco",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -1513,7 +1513,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BJ819D",
-"nome": "Brinco Ultra Ion",
+"nome": "Brinco Art Déco Dourado Texturizado",
 "cat": "Brinco",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -1529,7 +1529,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BL684D",
-"nome": "Brinco Ultra Ion",
+"nome": "Brinco Fio Dourado com Bolinha",
 "cat": "Brinco",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -1545,7 +1545,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BK292G",
-"nome": "Brinco Ultra Ion",
+"nome": "Brinco Bolinha Prateado",
 "cat": "Brinco",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -1561,7 +1561,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BJ814D",
-"nome": "Brinco Ultra Ion Pérola",
+"nome": "Brinco Vintage Dourado com Pérolas",
 "cat": "Brinco",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -1577,7 +1577,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BJ999D",
-"nome": "Brinco Ultra Ion Vermelho",
+"nome": "Brinco Trevo Vermelho e Dourado",
 "cat": "Brinco",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -1593,7 +1593,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BG337D",
-"nome": "Colar 15mm 40+5cm Ultra Ion",
+"nome": "Colar Trevo Dourado Texturizado",
 "cat": "Colar",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -1609,7 +1609,7 @@ window.PRODUTOS=[
 },
 {
 "id": "AW549",
-"nome": "Colar 40+10cm 2.6x6mm Ródio Branco",
+"nome": "Colar Elo Alongado Prateado",
 "cat": "Colar",
 "tipo": "Banhada",
 "promo": false,
@@ -1625,7 +1625,7 @@ window.PRODUTOS=[
 },
 {
 "id": "AX178",
-"nome": "Colar 40+10cm Ródio Branco",
+"nome": "Colar Medalha Pezinhos de Bebê",
 "cat": "Colar",
 "tipo": "Banhada",
 "promo": true,
@@ -1641,7 +1641,7 @@ window.PRODUTOS=[
 },
 {
 "id": "AQ156",
-"nome": "Colar 40+10cm Ródio Branco",
+"nome": "Colar Chifre Prateado com Pedras",
 "cat": "Colar",
 "tipo": "Banhada",
 "promo": false,
@@ -1657,7 +1657,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BJ289G",
-"nome": "Colar 40+5cm 3mm Ultra Ion",
+"nome": "Colar Cordão Torcido Prateado 3 mm",
 "cat": "Colar",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -1673,7 +1673,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BG393G",
-"nome": "Colar 40+5cm 5mm Ultra Ion",
+"nome": "Colar Cordão Torcido Prateado 5 mm",
 "cat": "Colar",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -1689,7 +1689,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BG395G",
-"nome": "Colar 40+5cm 8mm Ultra Ion",
+"nome": "Colar Cordão Torcido Prateado 8 mm",
 "cat": "Colar",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -1705,7 +1705,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BK925",
-"nome": "Colar 40+5cm Cristal Ródio Branco",
+"nome": "Colar Gota de Cristal Prateado",
 "cat": "Colar",
 "tipo": "Banhada",
 "promo": false,
@@ -1721,7 +1721,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BL212D",
-"nome": "Colar 40+5cm Preto Ultra Ion",
+"nome": "Colar Dourado com Ponto de Luz Preto",
 "cat": "Colar",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -1737,7 +1737,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BL216D",
-"nome": "Colar 40+5cm Ultra Ion",
+"nome": "Colar Medalha Raiada com Pedra Verde",
 "cat": "Colar",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -1753,7 +1753,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BJ884D",
-"nome": "Colar 40+5cm Ultra Ion Citrino",
+"nome": "Colar Gota Amarelo-Citrino",
 "cat": "Colar",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -1769,7 +1769,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BJ895D",
-"nome": "Colar 40+5cm Ultra Ion Pérola",
+"nome": "Colar Dourado com Pérola Solitária",
 "cat": "Colar",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -1785,7 +1785,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BJ892D",
-"nome": "Colar 40+5cm Ultra Ion Rubi Pink",
+"nome": "Colar Gota Vermelho-Rubi",
 "cat": "Colar",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -1801,7 +1801,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BJ953D",
-"nome": "Colar 40cm Ultra Ion Cristal",
+"nome": "Colar Ponto de Luz Dourado",
 "cat": "Colar",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -1817,7 +1817,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BL586",
-"nome": "Colar 45cm Cristal Ródio Branco",
+"nome": "Colar Navete de Cristal Prateado",
 "cat": "Colar",
 "tipo": "Banhada",
 "promo": false,
@@ -1833,7 +1833,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BM226",
-"nome": "Colar 45cm Esmeralda Ródio Branco",
+"nome": "Colar Redondo Verde-Esmeralda Prateado",
 "cat": "Colar",
 "tipo": "Banhada",
 "promo": false,
@@ -1849,7 +1849,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BM410",
-"nome": "Colar 45cm Água Marinha Ródio Branco",
+"nome": "Colar Gota Azul-Água Prateado",
 "cat": "Colar",
 "tipo": "Banhada",
 "promo": false,
@@ -1871,7 +1871,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BK932",
-"nome": "Colar 45cm Água Marinha Ródio Branco",
+"nome": "Colar Oval Azul-Água Prateado",
 "cat": "Colar",
 "tipo": "Banhada",
 "promo": false,
@@ -1887,7 +1887,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BA995",
-"nome": "Colar 50+10cm Ródio Branco",
+"nome": "Colar Corrente Delicada Prateada 50 cm",
 "cat": "Colar",
 "tipo": "Banhada",
 "promo": false,
@@ -1903,7 +1903,7 @@ window.PRODUTOS=[
 },
 {
 "id": "AS372",
-"nome": "Colar 60+10cm Ródio Branco",
+"nome": "Corrente Longa Prateada 60 cm",
 "cat": "Colar",
 "tipo": "Banhada",
 "promo": true,
@@ -1919,7 +1919,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BL781G",
-"nome": "Colar 60+5cm 3mm Ultra Ion",
+"nome": "Colar Longo Torcido Prateado 60 cm",
 "cat": "Colar",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -1935,7 +1935,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BM387",
-"nome": "Colar 7mm 40+5cm Colorido",
+"nome": "Colar Coração Colorido",
 "cat": "Colar",
 "tipo": "Banhada",
 "promo": false,
@@ -1951,7 +1951,7 @@ window.PRODUTOS=[
 },
 {
 "id": "AR558",
-"nome": "Colar Cartier 70+10cm 0.3x5mm Ródio Branco",
+"nome": "Corrente Longa Elo Alongado Prateada",
 "cat": "Colar",
 "tipo": "Banhada",
 "promo": false,
@@ -1967,7 +1967,7 @@ window.PRODUTOS=[
 },
 {
 "id": "AS338",
-"nome": "Colar Choker 30+10cm 0.5x3mm Ródio Branco",
+"nome": "Choker Elo Português Prateada",
 "cat": "Colar",
 "tipo": "Banhada",
 "promo": false,
@@ -1983,7 +1983,7 @@ window.PRODUTOS=[
 },
 {
 "id": "AX617",
-"nome": "Colar Choker 30+10cm 1.8mm Ródio Branco",
+"nome": "Choker Corrente Fina Prateada",
 "cat": "Colar",
 "tipo": "Banhada",
 "promo": false,
@@ -1999,7 +1999,7 @@ window.PRODUTOS=[
 },
 {
 "id": "AJ890",
-"nome": "Colar Choker 30+10cm 1.8x5mm Ródio Branco",
+"nome": "Choker Elo Alongado Prateada",
 "cat": "Colar",
 "tipo": "Banhada",
 "promo": false,
@@ -2015,7 +2015,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BF257",
-"nome": "Colar Choker 30+10cm Riviera Safira Leitoso 2mm Ródio Branco Safira",
+"nome": "Choker Riviera Azul",
 "cat": "Colar",
 "tipo": "Banhada",
 "promo": true,
@@ -2031,7 +2031,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BJ927D",
-"nome": "Colar Fita Fecho Boia Choker 40cm Ultra Ion",
+"nome": "Choker Fita Dourada com Fecho Boia",
 "cat": "Colar",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -2047,7 +2047,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BL679D",
-"nome": "Colar Gargantilha Ultra Ion",
+"nome": "Gargantilha Rígida Torcida Dourada",
 "cat": "Colar",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -2063,7 +2063,7 @@ window.PRODUTOS=[
 },
 {
 "id": "AK071",
-"nome": "Colar Menina 40+10cm",
+"nome": "Colar Menina de Patins Dourado",
 "cat": "Colar",
 "tipo": "Banhada",
 "promo": true,
@@ -2079,7 +2079,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BL332D",
-"nome": "Conjunto 40+5cm Cristal Ultra Ion",
+"nome": "Conjunto Triângulo de Cristal Dourado",
 "cat": "Conjunto",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -2095,7 +2095,7 @@ window.PRODUTOS=[
 },
 {
 "id": "AT263",
-"nome": "Pingente",
+"nome": "Pingente Cadeado Coração Dourado",
 "cat": "Pingente",
 "tipo": "Banhada",
 "promo": false,
@@ -2111,7 +2111,7 @@ window.PRODUTOS=[
 },
 {
 "id": "AS953",
-"nome": "Pingente Charm",
+"nome": "Pingente Cone Dourado",
 "cat": "Pingente",
 "tipo": "Banhada",
 "promo": true,
@@ -2127,7 +2127,7 @@ window.PRODUTOS=[
 },
 {
 "id": "AS958",
-"nome": "Pingente Charm",
+"nome": "Pingente Clipe de Papel Dourado",
 "cat": "Pingente",
 "tipo": "Banhada",
 "promo": true,
@@ -2143,7 +2143,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BD701",
-"nome": "Pingente Menina",
+"nome": "Pingente Menina de Patins Dourado",
 "cat": "Pingente",
 "tipo": "Banhada",
 "promo": false,
@@ -2159,7 +2159,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BD592",
-"nome": "Pingente Menina",
+"nome": "Pingente Menina Dourado Cravejado",
 "cat": "Pingente",
 "tipo": "Banhada",
 "promo": false,
@@ -2175,7 +2175,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BK210D",
-"nome": "Pulseira 14+5cm Ultra Ion",
+"nome": "Pulseira Elos Alongados Dourada",
 "cat": "Pulseira",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -2191,7 +2191,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BL190D",
-"nome": "Pulseira 15+5cm Ultra Ion",
+"nome": "Pulseira Malha Dourada",
 "cat": "Pulseira",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -2207,7 +2207,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BL735D",
-"nome": "Pulseira 15+5cm Ultra Ion",
+"nome": "Pulseira Corrente Fina Dourada",
 "cat": "Pulseira",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -2223,7 +2223,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BJ291G",
-"nome": "Pulseira 16+5cm 3mm Ultra Ion",
+"nome": "Pulseira Cordão Torcido Prateada",
 "cat": "Pulseira",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -2239,7 +2239,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BL199D",
-"nome": "Pulseira 16+5cm Ultra Ion",
+"nome": "Pulseira Elo Figaro Dourada",
 "cat": "Pulseira",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -2255,7 +2255,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BJ910G",
-"nome": "Pulseira 16+5cm Ultra Ion",
+"nome": "Pulseira Trançada Prateada",
 "cat": "Pulseira",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -2271,7 +2271,7 @@ window.PRODUTOS=[
 },
 {
 "id": "AO646",
-"nome": "Pulseira 17+5cm Ródio Branco",
+"nome": "Pulseira Corrente Prateada",
 "cat": "Pulseira",
 "tipo": "Banhada",
 "promo": true,
@@ -2287,7 +2287,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BG352D",
-"nome": "Pulseira 8mm Ultra Ion",
+"nome": "Bracelete Trevos Dourado",
 "cat": "Pulseira",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -2303,7 +2303,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BK721D",
-"nome": "Pulseira Ajustável Ultra Ion",
+"nome": "Pulseira Bolinha Dourada Ajustável",
 "cat": "Pulseira",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -2319,7 +2319,7 @@ window.PRODUTOS=[
 },
 {
 "id": "BJ950D",
-"nome": "Tornozeleira 20+4cm Ultra Ion",
+"nome": "Tornozeleira Elos Dourada",
 "cat": "Tornozeleira",
 "tipo": "Ultra Ion",
 "promo": false,
@@ -2335,7 +2335,7 @@ window.PRODUTOS=[
 },
 {
 "id": "AU509",
-"nome": "Tornozeleira 3mm 23+3cm Ródio Branco",
+"nome": "Tornozeleira Corações Prateada",
 "cat": "Tornozeleira",
 "tipo": "Banhada",
 "promo": false,
