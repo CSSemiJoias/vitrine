@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CS Store Semi Joias · Semijoias com garantia</title>
+<meta name="description" content="Semijoias Ultra Ion e banhadas: anéis, brincos, colares e pulseiras. Pix ou até 10x sem juros. Peça pelo WhatsApp.">
+<meta property="og:title" content="CS Store Semi Joias">
+<meta property="og:description" content="Semijoias com 6 meses de garantia. Peça pelo WhatsApp.">
+<meta property="og:image" content="img/logo.webp">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<header class="topo">
+  <a href="#inicio" class="marca" aria-label="CS Store Semi Joias, início">
+    <img src="img/favicon.png" alt="" width="34" height="42">
+    <span>CS Store <small>Semi Joias</small></span>
+  </a>
+  <nav class="menu" aria-label="Seções">
+    <a href="#catalogo">Catálogo</a>
+    <a href="#cuidados">Cuidados</a>
+    <a href="#como-comprar">Como comprar</a>
+  </nav>
+  <a class="btn-wpp pequeno" id="wpp-topo" target="_blank" rel="noopener">WhatsApp</a>
+</header>
+
+<section class="hero" id="inicio">
+  <img class="hero-logo" src="img/logo.webp" alt="Logo CS Semi Joias: monograma CS dourado sobre fundo verde" width="420" height="420">
+  <div class="hero-texto">
+    <p class="sobretitulo">Semijoias com garantia de 6 meses</p>
+    <h1>Brilho para todos os dias, <em>do seu jeito</em></h1>
+    <p>Anéis, brincos, colares e pulseiras com banho Ultra Ion ou banho tradicional. Escolha a sua peça e finalize pelo WhatsApp.</p>
+    <div class="hero-acoes">
+      <a href="#catalogo" class="btn-ouro">Ver o catálogo</a>
+      <a class="btn-linha" id="wpp-hero" target="_blank" rel="noopener">Falar no WhatsApp</a>
+    </div>
+    <ul class="selos">
+      <li>Pix ou até 10x sem juros</li>
+      <li>Correios, motoboy ou retirada</li>
+      <li>6 meses de garantia</li>
+    </ul>
+  </div>
+</section>
+
+<section class="catalogo" id="catalogo">
+  <div class="titulo-secao">
+    <p class="sobretitulo">Pronta entrega</p>
+    <h2>Catálogo</h2>
+  </div>
+
+  <div class="filtros">
+    <div class="chips" id="filtro-cat" role="group" aria-label="Categoria"></div>
+    <div class="linha-filtros">
+      <div class="chips" id="filtro-tipo" role="group" aria-label="Tipo de banho"></div>
+      <label class="busca">
+        <span class="sr">Buscar</span>
+        <input type="search" id="busca" placeholder="Buscar por nome ou código">
+      </label>
+      <label class="ordem">
+        <span class="sr">Ordenar</span>
+        <select id="ordem">
+          <option value="nome">Ordenar: nome</option>
+          <option value="menor">Menor preço</option>
+          <option value="maior">Maior preço</option>
+        </select>
+      </label>
+    </div>
+    <p class="contagem" id="contagem" aria-live="polite"></p>
+  </div>
+
+  <div class="grade" id="grade"></div>
+</section>
+
+<section class="tipos" id="tipos">
+  <div class="titulo-secao">
+    <p class="sobretitulo">Conheça os acabamentos</p>
+    <h2>Ultra Ion e banhadas</h2>
+  </div>
+  <div class="dois">
+    <article>
+      <h3>Ultra Ion</h3>
+      <p>Linha de banho premium do nosso fornecedor. Cada peça Ultra Ion está marcada no catálogo.</p>
+    </article>
+    <article>
+      <h3>Banhadas</h3>
+      <p>Banho tradicional em ródio branco ou em ouro, com o acabamento clássico das semijoias.</p>
+    </article>
+  </div>
+</section>
+
+<section class="cuidados" id="cuidados">
+  <div class="titulo-secao">
+    <p class="sobretitulo">Para a sua peça durar</p>
+    <h2>Cuidados</h2>
+  </div>
+  <ul class="lista-cuidados">
+    <li><strong>Por último.</strong> Coloque a peça depois de perfume, creme, maquiagem e protetor solar.</li>
+    <li><strong>Tire antes.</strong> Tire a peça para tomar banho, nadar (piscina e mar), fazer exercício, dormir e usar produtos de limpeza.</li>
+    <li><strong>Sem química.</strong> Evite contato com shampoo, sabonete, creme hidratante e protetor solar.</li>
+    <li><strong>Seque.</strong> Depois de usar, passe um pano macio e seco para tirar o suor.</li>
+    <li><strong>Guarde separada.</strong> Use saquinho ou caixinha, em lugar seco e longe do banheiro.</li>
+    <li><strong>Limpe com pano.</strong> Não use produto abrasivo, pasta de dente, álcool nem cloro.</li>
+  </ul>
+</section>
+
+<section class="como" id="como-comprar">
+  <div class="titulo-secao">
+    <p class="sobretitulo">Simples assim</p>
+    <h2>Como comprar</h2>
+  </div>
+  <ol class="passos">
+    <li><span>1</span><h3>Escolha</h3><p>Escolha a peça no catálogo e, se for anel, o tamanho.</p></li>
+    <li><span>2</span><h3>Chame no WhatsApp</h3><p>Toque em "Comprar pelo WhatsApp". A mensagem já vai pronta, com o código da peça.</p></li>
+    <li><span>3</span><h3>Pague e receba</h3><p>Pague por Pix ou cartão em até 10x sem juros. Receba pelos Correios ou por motoboy, ou retire em local combinado.</p></li>
+  </ol>
+  <div class="garantia">
+    <h3>Garantia de 6 meses</h3>
+    <p>Todas as peças têm 6 meses de garantia a partir da compra. A garantia não cobre mau uso, dano por acidente, desgaste natural do uso, peça escurecida por sujeira ou química (shampoo, sabonete, creme hidratante, protetor solar), peça quebrada, arranhada, amassada, arrebentada ou incompleta, e pedra opaca.</p>
+  </div>
+</section>
+
+<footer class="rodape">
+  <img src="img/logo.webp" alt="" width="120" height="120" loading="lazy">
+  <p><a id="wpp-rodape" target="_blank" rel="noopener">WhatsApp (13) 98163-3329</a> · <a href="https://www.instagram.com/semi.joiascs/" target="_blank" rel="noopener">Instagram @semi.joiascs</a></p>
+  <p class="miudo">Pagamento por Pix ou cartão em até 10x sem juros · Entrega pelos Correios, por motoboy ou retirada a combinar. Os preços e o estoque podem mudar: confirme pelo WhatsApp.</p>
+  <p class="miudo">© CS Store Semi Joias</p>
+</footer>
+
+<a class="wpp-flutuante" id="wpp-flutuante" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.6.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.7 1.2 3.1 1.3 3.4c.2.2 2.3 3.5 5.6 4.9 2.1.9 2.9 1 4 .8.6-.1 1.9-.8 2.2-1.5s.3-1.3.2-1.5c-.1-.1-.3-.2-.7-.4z"/></svg>
+</a>
+
+<dialog id="modal" aria-labelledby="m-nome">
+  <button class="fechar" id="m-fechar" aria-label="Fechar">×</button>
+  <div class="modal-corpo">
+    <img id="m-foto" alt="">
+    <div class="modal-info">
+      <p class="etiqueta" id="m-tipo"></p>
+      <h3 id="m-nome"></h3>
+      <p class="codigo" id="m-cod"></p>
+      <div id="m-tamanhos" class="tamanhos"></div>
+      <p class="preco" id="m-preco"></p>
+      <p class="parcela" id="m-parcela"></p>
+      <a class="btn-wpp" id="m-comprar" target="_blank" rel="noopener">Comprar pelo WhatsApp</a>
+      <details>
+        <summary>Cuidados com a peça</summary>
+        <p>Coloque por último, depois de perfume e creme. Tire para banho, piscina, mar, exercício e dormir. Seque com pano macio e guarde separada.</p>
+      </details>
+      <details>
+        <summary>Garantia, pagamento e entrega</summary>
+        <p>6 meses de garantia. Pix ou cartão em até 10x sem juros. Correios, motoboy ou retirada a combinar.</p>
+      </details>
+    </div>
+  </div>
+</dialog>
+
+<script src="produtos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
