@@ -17,6 +17,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.15;margin:0}
 /* topo */
 .topo{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:1.5rem;padding:.7rem clamp(1rem,4vw,3rem);background:rgba(14,34,23,.96);backdrop-filter:blur(6px);color:var(--off)}
 .marca{display:flex;align-items:center;gap:.6rem;text-decoration:none}
+.marca img{height:42px;width:auto}
 .marca span{font-family:var(--serif);font-size:1.35rem;color:var(--ouro-claro);line-height:1}
 .marca small{display:block;font-family:var(--sans);font-size:.62rem;letter-spacing:.3em;text-transform:uppercase;color:var(--ouro)}
 .menu{display:flex;gap:1.4rem;margin-left:auto}
@@ -35,7 +36,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.15;margin:0}
 
 /* hero */
 .hero{background:radial-gradient(ellipse at 30% 40%,var(--verde-3),var(--verde) 60%);color:var(--off);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center;gap:clamp(1.5rem,4vw,4rem);padding:clamp(2.5rem,6vw,5rem) clamp(1rem,6vw,6rem)}
-.hero-logo{width:100%;max-width:440px;margin-inline:auto;border-radius:6px;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.hero-logo{width:100%;max-width:330px;height:auto;margin-inline:auto;filter:drop-shadow(0 12px 30px rgba(0,0,0,.35))}
 .hero .sobretitulo{color:var(--ouro)}
 .hero h1{font-size:clamp(2.3rem,5vw,3.8rem);color:var(--off)}
 .hero h1 em{color:var(--ouro-claro)}
@@ -96,7 +97,7 @@ section{padding:clamp(3rem,7vw,5.5rem) clamp(1rem,5vw,4rem)}
 
 /* rodapé */
 .rodape{background:var(--verde);color:var(--off-2);text-align:center;padding:3rem 1rem 6rem}
-.rodape img{margin:0 auto 1rem;border-radius:6px}
+.rodape img{margin:0 auto 1rem;height:auto}
 .rodape a{color:var(--ouro-claro)}
 .miudo{font-size:.8rem;opacity:.8;max-width:40rem;margin:.6rem auto}
 
@@ -127,7 +128,7 @@ summary{cursor:pointer;font-weight:500;color:var(--verde)}
   .hero{grid-template-columns:1fr;text-align:center}
   .hero-texto>p{margin-inline:auto}
   .hero-acoes,.selos{justify-content:center}
-  .hero-logo{max-width:280px}
+  .hero-logo{max-width:200px}
   .dois,.lista-cuidados,.passos{grid-template-columns:1fr}
   .modal-corpo{grid-template-columns:1fr}
   .modal-corpo img{max-height:46vh}
