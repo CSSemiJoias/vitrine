@@ -1,6 +1,59 @@
+// Link CSV da planilha do Google (Arquivo > Compartilhar > Publicar na Web > CSV).
+// Vazio = usa o produtos.js. Peça com Estoque 0 some do site.
+var PLANILHA_CSV = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSSYiWd9z4JrQnYheD44h5UOmlsIKkeTwANaPJ-9_cqA2q0Ok4Luv2XlHBzbrkNgS4gRUTE0jbMZDW2/pub?gid=0&single=true&output=csv';
+
 (function(){
+  function csv(t){
+    var linhas = [], l = [], c = '', q = false;
+    for (var i = 0; i < t.length; i++){
+      var ch = t[i];
+      if (q){ if (ch === '"'){ if (t[i+1] === '"'){ c += '"'; i++; } else q = false; } else c += ch; }
+      else if (ch === '"') q = true;
+      else if (ch === ','){ l.push(c); c = ''; }
+      else if (ch === '\n' || ch === '\r'){ if (ch === '\r' && t[i+1] === '\n') i++; l.push(c); linhas.push(l); l = []; c = ''; }
+      else c += ch;
+    }
+    if (c || l.length){ l.push(c); linhas.push(l); }
+    return linhas;
+  }
+  function num(x){
+    x = String(x || '').replace(/R\$|\s/g, '');
+    if (x.indexOf(',') >= 0) x = x.replace(/\./g, '').replace(',', '.');
+    return parseFloat(x) || 0;
+  }
+  function daPlanilha(t){
+    var L = csv(t), cab = L.shift().map(function(h){ return h.trim().toLowerCase(); });
+    var ix = function(n){ return cab.indexOf(n); };
+    var mapa = {}, lista = [];
+    L.forEach(function(r){
+      var cod = (r[ix('código')] || '').trim(), id = (r[ix('peça')] || '').trim();
+      if (!cod || !id) return;
+      if (!mapa[id]){
+        mapa[id] = { id: id, nome: r[ix('nome')], cat: r[ix('categoria')], tipo: r[ix('tipo')],
+          promo: /^s/i.test(r[ix('promoção')] || ''), variantes: [], foto: 'img/pecas/' + id + '.webp' };
+        lista.push(mapa[id]);
+      }
+      mapa[id].variantes.push({ cod: cod, tam: (r[ix('tamanho')] || '').trim(), preco: num(r[ix('preço')]), estoque: num(r[ix('estoque')]) });
+    });
+    return lista;
+  }
+  function soComEstoque(lista){
+    return lista.map(function(p){
+      var v = p.variantes.filter(function(x){ return x.estoque > 0; });
+      return v.length ? Object.assign({}, p, { variantes: v }) : null;
+    }).filter(Boolean);
+  }
+  if (!PLANILHA_CSV) return iniciar(soComEstoque(window.PRODUTOS || []));
+  var ctl = new AbortController();
+  setTimeout(function(){ ctl.abort(); }, 8000); // Google demorou: usa o produtos.js
+  fetch(PLANILHA_CSV, { cache: 'no-store', signal: ctl.signal })
+    .then(function(r){ if (!r.ok) throw r; return r.text(); })
+    .then(function(t){ var l = daPlanilha(t); if (!l.length) throw 0; iniciar(soComEstoque(l)); })
+    .catch(function(){ iniciar(soComEstoque(window.PRODUTOS || [])); });
+})();
+
+function iniciar(P){
   var WPP = '5513981633329';
-  var P = window.PRODUTOS || [];
   var estado = {cat:'Todas', tipo:'Todos', busca:'', ordem:'nome'};
   var $ = function(id){ return document.getElementById(id); };
   var reais = function(v){ return v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'}); };
@@ -90,4 +143,4 @@
   $('modal').addEventListener('click', function(e){ if (e.target === this) this.close(); });
 
   render();
-})();
+}
