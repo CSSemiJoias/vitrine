@@ -43,13 +43,13 @@ var PLANILHA_CSV = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSSYiWd9z4Jr
       return v.length ? Object.assign({}, p, { variantes: v }) : null;
     }).filter(Boolean);
   }
-  if (!PLANILHA_CSV) return iniciar(soComEstoque(window.PRODUTOS || []));
+  if (!PLANILHA_CSV) return (window.aoCarregar || iniciar)(soComEstoque(window.PRODUTOS || []));
   var ctl = new AbortController();
   setTimeout(function(){ ctl.abort(); }, 8000); // Google demorou: usa o produtos.js
   fetch(PLANILHA_CSV, { cache: 'no-store', signal: ctl.signal })
     .then(function(r){ if (!r.ok) throw r; return r.text(); })
-    .then(function(t){ var l = daPlanilha(t); if (!l.length) throw 0; iniciar(soComEstoque(l)); })
-    .catch(function(){ iniciar(soComEstoque(window.PRODUTOS || [])); });
+    .then(function(t){ var l = daPlanilha(t); if (!l.length) throw 0; (window.aoCarregar || iniciar)(soComEstoque(l)); })
+    .catch(function(){ (window.aoCarregar || iniciar)(soComEstoque(window.PRODUTOS || [])); });
 })();
 
 function iniciar(P){

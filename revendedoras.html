@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seja revendedora · CS Store Semi Joias</title>
+<meta name="description" content="Quer revender semijoias da CS Store? Preencha o cadastro e envie pelo WhatsApp.">
+<meta property="og:title" content="Seja revendedora · CS Store Semi Joias">
+<meta property="og:description" content="Preencha o cadastro e envie pelo WhatsApp.">
+<meta property="og:image" content="https://csstoresemijoias.com.br/img/logo.webp">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<header class="topo">
+  <a href="./#inicio" class="marca" aria-label="CS Store Semi Joias, início">
+    <img src="img/monograma.png" alt="" width="36" height="42">
+    <span>CS Store <small>Semi Joias</small></span>
+  </a>
+  <nav class="menu" aria-label="Seções">
+    <a href="./#catalogo">Catálogo</a>
+    <a href="blog.html">Blog</a>
+    <a href="revendedoras.html" aria-current="page">Seja revendedora</a>
+    <a href="./#cuidados">Cuidados</a>
+    <a href="./#como-comprar">Como comprar</a>
+  </nav>
+  <a class="btn-wpp pequeno" href="https://wa.me/5513981633329?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20CS%20Store%20Semi%20Joias%20e%20gostaria%20de%20ajuda." target="_blank" rel="noopener">WhatsApp</a>
+</header>
+
+
+<section class="faixa">
+  <p class="sobretitulo">Trabalhe com a gente</p>
+  <h1>Seja revendedora <em>CS Store</em></h1>
+  <p>Gosta de semijoias e quer vender para as suas amigas e clientes? Preencha o cadastro e a gente conversa pelo WhatsApp.</p>
+</section>
+
+<section>
+  <form class="cadastro" id="cadastro">
+    <h2>Cadastro de revendedora</h2>
+    <label>Nome completo
+      <input name="nome" autocomplete="name" required maxlength="80"></label>
+    <label>Seu WhatsApp, com DDD
+      <input name="fone" type="tel" inputmode="tel" autocomplete="tel" required maxlength="20" placeholder="(13) 90000-0000"></label>
+    <label>Cidade e estado
+      <input name="cidade" required maxlength="80" placeholder="Guarujá, SP"></label>
+    <label>Instagram (opcional)
+      <input name="insta" maxlength="60" placeholder="@seuperfil"></label>
+    <label>Você já revende algum produto?
+      <select name="exp" required>
+        <option value="">Escolha</option>
+        <option>Sim, semijoias</option>
+        <option>Sim, outros produtos</option>
+        <option>Ainda não</option>
+      </select></label>
+    <label>Quer contar mais alguma coisa? (opcional)
+      <textarea name="obs" rows="3" maxlength="400"></textarea></label>
+    <button class="btn-wpp" type="submit">Enviar pelo WhatsApp</button>
+    <p class="aviso">O WhatsApp abre com o seu cadastro já escrito: é só tocar em enviar. O site não guarda os seus dados.</p>
+    <p class="aviso" id="retorno" role="status"></p>
+  </form>
+</section>
+
+<section class="como">
+  <div class="titulo-secao">
+    <p class="sobretitulo">Simples assim</p>
+    <h2>Como funciona</h2>
+  </div>
+  <ol class="passos">
+    <li><span>1</span><h3>Preencha</h3><p>Conte quem é você e em que cidade quer vender.</p></li>
+    <li><span>2</span><h3>Envie</h3><p>O cadastro chega para nós pelo WhatsApp.</p></li>
+    <li><span>3</span><h3>Converse</h3><p>Nós respondemos e explicamos as condições para revender.</p></li>
+  </ol>
+</section>
+<footer class="rodape">
+  <img src="img/logo-claro.png" alt="" width="110" height="151" loading="lazy">
+  <p><a href="https://wa.me/5513981633329?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20CS%20Store%20Semi%20Joias%20e%20gostaria%20de%20ajuda." target="_blank" rel="noopener">WhatsApp (13) 98163-3329</a> · <a href="https://www.instagram.com/semi.joiascs/" target="_blank" rel="noopener">Instagram @semi.joiascs</a></p>
+  <p class="miudo">Pagamento por Pix ou cartão em até 10x sem juros · Entrega pelos Correios, por motoboy ou retirada a combinar. Os preços e o estoque podem mudar: confirme pelo WhatsApp.</p>
+  <p class="miudo">© CS Store Semi Joias</p>
+</footer>
+
+<a class="wpp-flutuante" href="https://wa.me/5513981633329?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20CS%20Store%20Semi%20Joias%20e%20gostaria%20de%20ajuda." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.6.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.7 1.2 3.1 1.3 3.4c.2.2 2.3 3.5 5.6 4.9 2.1.9 2.9 1 4 .8.6-.1 1.9-.8 2.2-1.5s.3-1.3.2-1.5c-.1-.1-.3-.2-.7-.4z"/></svg>
+</a>
+
+
+<script>
+document.getElementById('cadastro').addEventListener('submit', function(e){
+  e.preventDefault();
+  var f = this.elements, v = function(n){ return f[n].value.trim(); };
+  var dig = v('fone').replace(/\D/g, '');
+  f.fone.setCustomValidity(dig.length >= 10 && dig.length <= 13 ? '' : 'Escreva o número com DDD.');
+  if (!this.reportValidity()) return;
+  var url = 'https://wa.me/5513981633329?text=' + encodeURIComponent(
+    'Olá! Quero ser revendedora da CS Store Semi Joias.\n' +
+    '\nNome: ' + v('nome') + '\nWhatsApp: ' + v('fone') + '\nCidade: ' + v('cidade') +
+    (v('insta') ? '\nInstagram: ' + v('insta') : '') + '\nJá revende: ' + v('exp') +
+    (v('obs') ? '\nMensagem: ' + v('obs') : ''));
+  var r = document.getElementById('retorno');
+  r.textContent = 'Se o WhatsApp não abriu, ';
+  var a = document.createElement('a'); a.href = url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'toque aqui';
+  r.append(a, '.');
+  window.open(url, '_blank', 'noopener');
+});
+document.getElementById('cadastro').elements.fone.addEventListener('input', function(){ this.setCustomValidity(''); });
+</script>
+</body>
+</html>
