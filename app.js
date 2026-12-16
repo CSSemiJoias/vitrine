@@ -118,6 +118,10 @@ function iniciar(P){
     $('m-nome').textContent = p.nome;
     $('m-tipo').textContent = p.tipo;
     $('m-tipo').className = 'etiqueta ' + (p.tipo === 'Banhada' ? 'banhada' : '');
+    var acessorio = p.tipo === 'Acessório'; // acessório não tem a garantia de 6 meses nem os cuidados de semijoia
+    $('m-cuidados').parentNode.hidden = acessorio;
+    $('m-garantia').hidden = acessorio;
+    $('m-condicoes').textContent = acessorio ? 'Pagamento e entrega' : 'Garantia, pagamento e entrega';
     var boxT = $('m-tamanhos'); boxT.innerHTML = '';
     function atual(){
       $('m-cod').textContent = 'Código ' + sel.cod;
