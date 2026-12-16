@@ -2348,5 +2348,21 @@ window.PRODUTOS=[
 }
 ],
 "foto": "img/pecas/AU509.webp"
+},
+{
+"id": "PJ001",
+"nome": "Porta-Joias Quadrado Verde",
+"cat": "Porta-joias",
+"tipo": "Acessório",
+"promo": false,
+"variantes": [
+{
+"cod": "PJ001",
+"tam": null,
+"preco": 39.99,
+"estoque": 10
+}
+],
+"foto": "img/pecas/PJ001.webp"
 }
 ];
